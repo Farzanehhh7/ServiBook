@@ -1,0 +1,15 @@
+Django==4.2.13
+djangorestframework==3.15.1
+djangorestframework-simplejwt==5.3.1
+django-filter==23.5
+django-cors-headers==4.3.1
+channels==4.3.2
+daphne==4.1.2
+Pillow==10.3.0
+reportlab==4.1.0
+pytest-django==4.8.0
+pytest==8.2.0
+pytest-asyncio==0.23.6
+factory-boy==3.3.0
+python-decouple==3.8
+psycopg2-binary==2.9.9
